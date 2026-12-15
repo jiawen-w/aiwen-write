@@ -1,6 +1,6 @@
 # aiwen-write
 
-融合 [`oil-write`](https://github.com/oil-oil/oil-write) 的采访式起稿、[`oil-tone`](https://github.com/oil-oil/oil-tone) 的自然母语语感，以及个人在微信公众号、今日头条和 X 平台实测跑通的「算账式平视」写作与排版规范。
+融合 [`oil-write`](https://github.com/oil-oil/oil-write) 的采访式起稿、[`oil-tone`](https://github.com/oil-oil/oil-tone) 的自然母语语感，以及个人在微信公众号、今日头条和 X 平台实测跑通的冷静平视写作与排版规范。
 
 适合用来写有个人观点的长文、人物与行业深描、消费/公共治理稿、已有初稿去 AI 味润色，以及一稿多平台分发。
 
